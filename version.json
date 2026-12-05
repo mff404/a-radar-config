@@ -1,11 +1,11 @@
 {
-  "latest_version_code": 102,
-  "min_version_code": 102,
+  "latest_version_code": 1,
+  "min_version_code": 1,
   "latest_version_name": "1.0.0",
   "title": "Вышла новая версия",
   "changelog": [
     "Улучшили стабильность работы приложения",
     "Исправили ошибки отображения"
   ],
-  "update_url": "https://www.rustore.ru/catalog/app/твой.package.name"
+  "update_url": "https://www.rustore.ru/catalog/app/ru.aradar"
 }
